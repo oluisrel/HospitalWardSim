@@ -1,0 +1,24 @@
+# Core ABM library
+mesa==2.4.0
+scikit-fuzzy
+
+# Data handling
+pandas
+numpy
+
+# RL library
+tensorflow
+
+# LLM library
+openai
+google-generativeai
+
+# Visualization
+matplotlib
+seaborn
+
+# PDF Generation
+fpdf
+
+# Notebooks
+jupyter
